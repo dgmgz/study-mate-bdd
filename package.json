@@ -1,0 +1,20 @@
+{
+  "name": "study-mate-bdd",
+  "version": "1.0.0",
+  "description": "Proyecto BDD con Cucumber y JavaScript. Actividad extraordinaria de Ingeniería del Software Avanzada (Study Mate).",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "keywords": [
+    "bdd",
+    "cucumber",
+    "gherkin",
+    "javascript"
+  ],
+  "author": "David Gómez Monedero",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^12.9.0"
+  }
+}
