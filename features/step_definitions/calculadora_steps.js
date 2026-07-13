@@ -15,3 +15,7 @@ When('sumo los dos números', function () {
 Then('el resultado debe ser {int}', function (esperado) {
   assert.strictEqual(this.resultado, esperado);
 });
+
+When('resto los dos números', function () {
+  this.resultado = this.calculadora.resta(this.a, this.b);
+});
