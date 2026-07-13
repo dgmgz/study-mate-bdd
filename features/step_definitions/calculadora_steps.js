@@ -23,3 +23,7 @@ When('resto los dos números', function () {
 When('multiplico los dos números', function () {
   this.resultado = this.calculadora.multiplica(this.a, this.b);
 });
+
+When('divido los dos números', function () {
+  this.resultado = this.calculadora.divide(this.a, this.b);
+});
