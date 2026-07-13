@@ -19,3 +19,7 @@ Then('el resultado debe ser {int}', function (esperado) {
 When('resto los dos números', function () {
   this.resultado = this.calculadora.resta(this.a, this.b);
 });
+
+When('multiplico los dos números', function () {
+  this.resultado = this.calculadora.multiplica(this.a, this.b);
+});
